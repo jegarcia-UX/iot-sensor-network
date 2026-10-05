@@ -1,0 +1,20 @@
+{
+  "name": "mercaldas-iot-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma IoT Industrial para Monitoreo de Cavas de Refrigeración y Congelación — Mercaldas",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "npm --prefix packages/backend run dev",
+    "dev:frontend": "npm --prefix packages/frontend run dev",
+    "dev:simulator": "npm --prefix packages/simulator run dev",
+    "dev": "concurrently -k -p \"[{name}]\" -c \"blue,green,magenta\" -n \"BACKEND,FRONTEND,SIMULATOR\" \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:simulator\"",
+    "build": "npm --prefix packages/backend run build && npm --prefix packages/frontend run build && npm --prefix packages/simulator run build",
+    "test": "npm --prefix packages/backend run test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

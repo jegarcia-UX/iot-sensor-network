@@ -1,0 +1,34 @@
+
+# --- Added for GitHub upload ---
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*service_account*.json
+mercaldas-etl-sheets-*.json
+# Dependencies / builds
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.next/
+dist/
+build/
+out/
+*.exe
+# Local data / logs
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+logs/
+*.log
+*.zip
+# OS / editor
+.DS_Store
+Thumbs.db
+PERSONAL*.xls*
